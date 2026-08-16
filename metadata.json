@@ -1,0 +1,6 @@
+{
+  "name": "Casos Clínicos Interactivos",
+  "description": "Interactive clinical cases simulator inspired by NEJM and Mass General CPCs, featuring step-by-step diagnostic reasoning, imagery, and detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
